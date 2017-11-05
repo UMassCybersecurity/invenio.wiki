@@ -1,0 +1,1 @@
+We can find hosts on the network. From A: is it on the network to Z: what's it doing, hell, sometimes we can automatically hack these hosts.
