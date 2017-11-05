@@ -1,0 +1,1 @@
+It scans everything; that's pretty cool.
